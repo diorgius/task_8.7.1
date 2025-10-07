@@ -1,0 +1,187 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: ghostwhite;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 0px 4px 0px;
+    border-bottom: 0.2rem solid gray;
+    background-color: #81b8d1;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.maintitle {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-top: 35px;
+}
+
+.btnstart {
+    width: 410px;
+    height: 45px;
+    border-width: 3px;
+    border-radius: 10px;
+    background-color: #B7D9E8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.9rem;
+}
+
+.btnstart:hover {
+    color: white;
+}
+
+.btnstart:active {
+    color: black;
+}
+
+.inputvalueform {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.inputvalue {
+    width: 200px;
+    height: 35px;
+    margin: 10px;
+    border-width: 3px;
+    border-radius: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.8rem;
+}
+
+.inputvalue:focus {
+    outline: none;
+}
+
+.btnplay {
+    width: 200px;
+    height: 45px;
+    border-width: 3px;
+    border-radius: 10px;
+    background-color: #B7D9E8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.9rem;
+}
+
+.btnplay:hover {
+    color: white;
+}
+
+.btnplay:active {
+    color: black;
+}
+
+#gamemainwindow {
+    margin: 50px 0 30px 0;
+}
+
+.cardwindow {
+    margin: auto;
+    width: 400px;
+    height: 300px;
+    border: 3px solid gray;
+    border-radius: 10px;
+    background-color: #d7e2d790;
+}
+
+.cardheader, .cardfooter {
+    height: 15%;
+    border-bottom: 1px solid gray;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.cardbody, .btngroup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 35%;
+    background-color: azure;
+}
+
+.button {
+    width: 80px;
+    height: 70px;
+    border: none;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.btnchange {
+    background-color: #03b1b1;
+}
+
+.btnchange:hover {
+    background-color: #09a8a8;
+    box-shadow: 0 0 3px grey;
+    color: white;
+}
+
+.btnsuccess {
+    background-color: #00CC00;
+}
+
+.btnsuccess:hover {
+    background-color: #05b805;
+    box-shadow: 0 0 3px grey;
+    color: white;
+}
+
+.btnchange:active, .btnsuccess:active {
+    color: black;
+}
+    
+.btnretry {
+    width: 90px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background-color: #B7D9E8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.8rem;
+}
+
+.btnretry:hover {
+    background-color: #84a6b4;
+    color: white;
+}
+
+.btnretry:active {
+    color: black;
+}
+
+.cardfooter {
+    height: 15%;
+    border-top: 1px solid gray;
+    text-align: center;
+    padding-top: 6px; 
+} 
+
+footer {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    border-top: 0.15rem solid gray;
+    background-color: #81b8d1;
+    margin-top: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:0.8rem;
+}
